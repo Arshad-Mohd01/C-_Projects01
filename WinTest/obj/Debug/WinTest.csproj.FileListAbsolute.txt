@@ -1,0 +1,11 @@
+E:\ASP2022\WinTest\WinTest\bin\Debug\WinTest.exe.config
+E:\ASP2022\WinTest\WinTest\bin\Debug\WinTest.exe
+E:\ASP2022\WinTest\WinTest\bin\Debug\WinTest.pdb
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.csproj.AssemblyReference.cache
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.Form1.resources
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.Properties.Resources.resources
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.csproj.GenerateResource.cache
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.csproj.CoreCompileInputs.cache
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.exe
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.pdb
+E:\ASP2022\WinTest\WinTest\obj\Debug\WinTest.exe.config
